@@ -1,9 +1,11 @@
 // ==UserScript==
 // @name         Better YouTube
 // @namespace    http://tampermonkey.net/
-// @version      4.0
+// @version      4.1
 // @description  Better YouTube by TrockenerStuhl: cleanes Redesign, Liquid Glass, ins YouTube eingebautes Menü, dynamisches Leuchten, Video-Filter, Bereits-gesehen-Filter, Schlaf-Timer, SponsorBlock, Return Dislike u.v.m.
 // @author       TrockenerStuhl
+// @updateURL    https://raw.githubusercontent.com/Jenos2006/BetterYoutube/refs/heads/main/BetterYoutube-UserScript.js
+// @downloadURL  https://raw.githubusercontent.com/Jenos2006/BetterYoutube/refs/heads/main/BetterYoutube-UserScript.js
 // @match        *://*.youtube.com/*
 // @match        *://*.youtube-nocookie.com/*
 // @icon         https://www.youtube.com/s/desktop/28b0985e/img/favicon.ico
